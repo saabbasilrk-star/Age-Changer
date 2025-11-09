@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Age Timeline Photo Editor",
+  "description": "An AI-powered photo editor that allows you to upload a picture of a person and use a slider to make them appear older or younger using Gemini's image editing capabilities.",
+  "requestFramePermissions": []
+}
